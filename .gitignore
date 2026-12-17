@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# JAR и данные
+*.jar
+*.csv
+
+# IDE
+.idea/
+.vscode/
+*.iml
